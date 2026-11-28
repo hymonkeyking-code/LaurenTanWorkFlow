@@ -1,0 +1,16 @@
+---
+description: Trust-ladder guardrails (Lauren Tan method) for every agent task in this repo
+alwaysApply: true
+---
+
+- For every coding task, use the `trust-ladder` skill (or `/poteto-mode`) and keep its steps in the todo list.
+- Never claim a cause you have not inspected. Never report done without evidence from the real artifact via the `verify-<app>` skill.
+- The author's own check is not a verdict. A separate agent posts PASS / PASS+NOTES / FAIL, or the change is marked self-verified for human review.
+- Pause for irreversible writes: force-push to shared branches, deploys, data deletion, customer messages.
+- A correction given twice becomes a lint, type, test or CI check (`/correct`), not another line here.
+
+## Rule table (rule → what enforces it)
+
+| Rule | Enforced by |
+|---|---|
+| _add one row per encoded lesson_ | _lint / type / CI job / test name_ |
